@@ -1,0 +1,214 @@
+<!-- Declares the document type and version of HTML -->
+<!DOCTYPE html>
+
+<!-- Sets the language of the webpage to English -->
+ <html lang="en">
+
+<head>
+    <!-- Ensures correct character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- This viewport tag auto adjust the semantics of the tags, preveneting the overflow or the breakage of the tags -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Sets the title shown in the browser tab -->
+    <title>HTML Technical Documentation</title>
+
+    <!-- Links the external CSS file for styling -->
+    <link rel="stylesheet" href="../ITT208_Campbell_Kemar_MajorProject/css/styles.css">
+</head>
+
+<body>
+
+<!-- Main container that holds the entire page layout -->
+<div class="container">
+
+<!-- Sidebar navigation menu -->
+<nav class="sidebar">
+    <h2>Documentation</h2>
+
+    <!--Links to navigate to sections on the page -->
+    <a href="#creator">Creator</a>
+    <a href="#html">What is HTML?</a>
+    <a href="#css">What is CSS?</a>
+    <a href="#js">What is JavaScript?</a>
+    <a href="#form">Survey Form</a>
+</nav>
+
+<!-- Main content area -->
+<main class="content">
+
+<!-- Creator section -->
+<section id="creator">
+    <h2>About The Developer</h2>
+
+    <!-- Displays image -->
+    <img src="../ITT208_Campbell_Kemar_MajorProject/images/kemar.jpeg" alt="Developer Photo">
+
+    <!-- About me and project -->
+    <p>
+        Firstly, my name is Kemar Campbell. I am studying to obtain a Bachelors in 
+        Science Degree in the field of Networking with  Cybersecurity at the 
+        University of the commonwealth caribbean. As i  progress through my studies 
+        I'm becoming more nterested in web design and development. I made this 
+        technical documentation webpage for my Internet Authoring Major Project 
+        Assignment to show that I am comfortable with how to use HTML structure, 
+        CSS styling, and basic JavaScript interactivity.
+    </p>
+
+    <p>    
+        Secondly, In working on this 
+        project I used semantic HTML elements like headings, paragraphs, lists, 
+        images, links, and forms to make sure that  my web page was easy to read 
+        and had a clear structure.  I also ensured that the website was organised 
+        into two sections, and the sidebar menu had anchor links that made it easy 
+        for users to find their way around.
+    </p>
+
+    <p>
+        Additionally, I included the use of external CSS  to change the layout, colour 
+        scheme, typography, and spacing of the website so that it looked clean and 
+        professional to prospective users. JavaScript was also used to improve user
+        interaction by adding button events and form validation for additional 
+        functionality.This helped to devope my diversity in handeling various issues 
+        in web development.
+    </p>
+
+    <p>
+        In summary, this project helped me learn how to develope webpage content, 
+        link outside resources to my website, manage file structures, and troubleshoot 
+        common mistakes. This experience has helped me learn more about the basics of 
+        web development and made me comfortable with designing websites that are 
+        websites that work well look professional and are easy to use.
+    </p>
+
+    <!-- Link to resume -->
+    <a href="../ITT208_Campbell_Kemar_MajorProject/resume/resume.pdf" target="_blank">View My Resume</a>
+</section>
+
+<!-- HTML explanation section -->
+<section id="html">
+    <h2>What is HTML?</h2>
+    <p>
+       HTML is the standard markup language used to create and structure web pages.
+        It defines the content and layout of a webpage using elements such as headings,
+        paragraphs, images, links, and forms. Web browsers read HTML files and render
+        them into the pages users see online. HTML works together with CSS for
+        styling and JavaScript for interactivity.
+
+    </p>
+    <p>
+        HTML uses elements such as headings, paragraphs, images, and links.
+    </p>
+    <a href="https://www.w3schools.com/html/" target="_blank">
+        Sample HTML Website
+    </a>
+</section>
+
+<!-- CSS explanation section -->
+<section id="css">
+    <h2>What is CSS?</h2>
+     <p> CSS, or Cascading Style Sheets, is a style sheet language used to control 
+         the presentation and visual layout of web pages written in HTML or XML. 
+         It defines how elements should appear on screens, paper, or other media,
+         covering aspects like colors, fonts, spacing, and responsive design. CSS 
+         is considered one of the core technologies of the web because it separates 
+         content from design, improving flexibility, consistency, and accessibility 
+         across websites.
+    </p>
+
+    <h3>Why CSS is Used</h3>
+    <ul>
+        <li>Controls layout and design</li>
+        <li>Improves consistency</li>
+        <li>Separates content from style</li>
+    </ul>
+
+    <h3>CSS Syntax</h3>
+    <pre><code>
+selector {
+    property: value;
+}
+    </code></pre>
+
+    <h3>Types of CSS</h3>
+    <ol>
+        <li>Inline CSS</li>
+        <li>Internal CSS</li>
+        <li>External CSS</li>
+    </ol>
+</section>
+
+<!-- JavaScript explanation section -->
+<section id="js">
+    <h2>What is JavaScript?</h2>
+    <p>
+        JavaScript is a programming language that allows web pages to have dynamic,
+         interactive behavior. It works alongside HTML (structure) and CSS (design) 
+         as one of the core technologies of the web. JavaScript enables features like 
+         animations, form validation, interactive maps, real time updates, and 
+         multimedia control.
+
+    </p>
+
+    <p>
+        The three (3) main ways JavaScript is included on a webpage:
+    </p>
+
+    <ul>
+        <li>Inline JavaScript</li>
+        <li>Internal JavaScript</li>
+        <li>External JavaScript</li>
+    </ul>
+
+    <!-- Button that triggers JavaScript function -->
+    <button onclick="showAlert()">Click Me</button>
+</section>
+
+<!-- Survey form section -->
+<section id="form">
+    <h2>Survey Form</h2>
+
+
+    <!-- Form to collect user information-->
+    <form id="surveyForm()">
+        <label>Name</label>
+        <input id="name" type="text" required>
+
+        <label>Email</label>
+        <input id="email" type="email" required>
+
+        <label>Age</label>
+        <input id="age" type="number" required>
+
+        <label>Which option best describes you?</label>
+
+        <!-- Dropdown menu -->
+        <select id="role">
+            <option value="">-- Select --</option>
+            <option>Student</option>
+            <option>Professional</option>
+        </select>
+
+        <!-- Radio buttons -->
+        <label>Would you recommend my website to others?</label>
+        <input type="radio" name="recommend" value="Yes"> Yes
+        <input type="radio" name="recommend" value="No"> No
+        <input type="radio" name="recommend" value="Maybe"> Maybe
+
+        <!-- Area to display form messages -->
+        <p id="formMessage"></p>
+
+        <!-- Submit button -->
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+</main>
+</div>
+
+<!-- Links external JavaScript file -->
+<script src="../ITT208_Campbell_Kemar_MajorProject/js/script.js"></script>
+
+</body>
+</html>
